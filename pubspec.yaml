@@ -1,0 +1,35 @@
+name: crossword_game
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.2.8+4
+  path: ^1.8.3
+  shared_preferences: ^2.1.1
+  confetti: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - asset/word_search_levels.json
+    - asset/word_search_data/animals.json
+    - asset/word_search_data/colors.json
+    - asset/word_search_data/countries.json
+    - asset/word_search_data/flowers.json
+    - asset/word_search_data/food.json
+    - asset/word_search_data/fruits.json
+    - asset/word_search_data/furniture.json
+    - asset/word_search_data/programming.json
+    - asset/word_search_data/vehicles.json
+    - asset/word_search_data/weather.json
