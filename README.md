@@ -1,3 +1,3 @@
-# crossword_game
+# Word Search Game
 
-A new Flutter project.
+A Flutter-based crossword/word search puzzle game with levels, categories, and offline play support.
